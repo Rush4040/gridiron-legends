@@ -12,7 +12,7 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Open **Releases** on the right and download `GridironLegends 8.0.0 for friends.zip`.
+1. Download [GridironLegends-8.0.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.0.0/GridironLegends-8.0.0.zip) (812 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
