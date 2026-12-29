@@ -2,6 +2,10 @@
 
 A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.0.0.
 
+## [DOWNLOAD THE MOD (812 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.0.0/GridironLegends-8.0.0.zip)
+
+**Do not use the green Code button.** That only downloads this page, not the mod or its installer.
+
 ![Rookie and Legend cards](cards.png)
 
 - 2,829 football cards, plus graded slabs, Rookie Cards and Legends hidden in packs
