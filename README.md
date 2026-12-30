@@ -1,29 +1,39 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.3.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.4.0.
 
-## [DOWNLOAD THE MOD (687 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.3.0/GridironLegends-8.3.0.zip)
+## [DOWNLOAD THE MOD (691 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.4.0/GridironLegends-8.4.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
 ![Rookie and Legend cards](cards.png)
 
-- 2,829 football cards, plus graded slabs, Rookie Cards and Legends hidden in packs
+- 2,830 football cards, plus graded slabs, Rookie Cards and Legends hidden in packs
 - Sit down at a battle table, pick your team, press PREPARE, and your cards play an automatic football game, filmed like TV
+- A Playbook Pack with 50 real football plays to collect
 - Football packs, shelf items, posters, statues, floors and wallpaper
 - Seasons, playoffs, rings, team chemistry and a season leaders poster
 - Works online with friends. Everybody needs the same version
 
 ## Install
 
-1. Download [GridironLegends-8.3.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.3.0/GridironLegends-8.3.0.zip) (687 MB).
+1. Download [GridironLegends-8.4.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.4.0/GridironLegends-8.4.0.zip) (691 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.3.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.4.0 is on**.
 
-Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.3.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.4.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 8.4.0
+
+![Playbook cards](plays.jpg)
+
+- The 50 old magic cards in the Playbook Pack are gone. They are 50 football plays now: runs, passes, trick plays, defenses and kicks, each with a drawing and one simple line about how it works
+- One card was still an old monster card. It is Adam Thielen now, so there are 2,830 football cards
+- The last battle words are football words now: the tables, the mats, the album, the daily summary
+- On a slow computer the cards could stay old for the whole evening. The mod now keeps trying until they are in
 
 ## New in 8.3.0
 
