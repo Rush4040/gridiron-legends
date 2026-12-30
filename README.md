@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.5.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.6.0.
 
-## [DOWNLOAD THE MOD (691 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.5.0/GridironLegends-8.5.0.zip)
+## [DOWNLOAD THE MOD (707 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.6.0/GridironLegends-8.6.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,24 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Download [GridironLegends-8.5.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.5.0/GridironLegends-8.5.0.zip) (691 MB).
+1. Download [GridironLegends-8.6.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.6.0/GridironLegends-8.6.0.zip) (707 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.5.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.6.0 is on**.
 
-Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.5.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.6.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 8.6.0
+
+![The new players](players.jpg)
+
+- The players in the football match are completely new. They are built from a real human body, with real hands, legs, face masks and cleats. Elbows, knees, hips and shoulders bend like skin instead of like a toy
+- Three body types: lean receivers, solid backs, heavy linemen. Everybody still has his own height, name and number
+- All 76 uniforms are painted again: cloth folds, belts, sleeve stripes, team socks and helmet marks
+- All players share the same shapes, so the new look costs the computer about as much as the old one
+- The scoreboard says TOUCHDOWN after a touchdown instead of an old down and distance
 
 ## New in 8.5.0
 
