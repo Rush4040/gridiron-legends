@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.4.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.5.0.
 
-## [DOWNLOAD THE MOD (691 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.4.0/GridironLegends-8.4.0.zip)
+## [DOWNLOAD THE MOD (691 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.5.0/GridironLegends-8.5.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,20 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Download [GridironLegends-8.4.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.4.0/GridironLegends-8.4.0.zip) (691 MB).
+1. Download [GridironLegends-8.5.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.5.0/GridironLegends-8.5.0.zip) (691 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.4.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.5.0 is on**.
 
-Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.4.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.5.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 8.5.0
+
+- Help for slow computers: if the shop stays below about 40 frames a second, football items far away lose their shadows and stop being drawn sooner. On a fast computer nothing changes
+- The two books in the corner of the shop screen are a football and a play now, not a star and a flame
+- The Gridiron Legends logo is on the loading screen, the pause menu and the start screens too. The first loading screen of the evening may still show the old one
 
 ## New in 8.4.0
 
