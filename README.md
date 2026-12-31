@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.6.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.9.0.
 
-## [DOWNLOAD THE MOD (707 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.6.0/GridironLegends-8.6.0.zip)
+## [DOWNLOAD THE MOD (707 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.0/GridironLegends-8.9.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,34 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Download [GridironLegends-8.6.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.6.0/GridironLegends-8.6.0.zip) (707 MB).
+1. Download [GridironLegends-8.9.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.0/GridironLegends-8.9.0.zip) (707 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.6.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.9.0 is on**.
 
-Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.6.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.9.0. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 8.9.0
+
+![A deep pass, step by step](play.jpg)
+
+- The bodies are rebuilt too: shoulders rise with the arms, the waist bends, hips and knees are round, the pants fit, and arms no longer pass through a player's own body. All uniforms are painted again
+- The way the players move is completely new. Throwing, running, cutting, spinning, diving, falling and getting up are built on recordings of real people
+- Blockers stand at arm's length with bent knees and their hands on the other man's chest. Helmets and bodies keep apart instead of passing through each other
+- Tacklers dive at the legs, wrap up and ride the man down. Catches are made with two hands and pulled in to the body
+- New kicks, punts and huddle. A punter waits for the snap, takes his steps, drops the ball and kicks it
+- Replays show all of it in slow motion, and the camera stays on the ball
+- Everybody who plays together needs 8.9.0, because the football rules changed
+
+## New in 8.7.0
+
+- The football is closer to the real NFL. Linebackers no longer run into the backfield before the handoff, blockers have a man to block, and far fewer runs lose yards. In my test matches: about 5 yards a run and 64% of passes caught
+- Quarterbacks no longer throw to wide open men out of bounds
+- On passing plays the camera shows the receivers too, and looks ahead to where the ball comes down
+- The ticker names every play before it starts. On third and fourth down it says in plain words how many yards they need
+- "What a catch" and replays are for plays that deserve them
 
 ## New in 8.6.0
 

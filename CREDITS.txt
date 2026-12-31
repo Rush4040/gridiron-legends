@@ -16978,3 +16978,11 @@ Rookie, Legend and graded cards are made from the same photos listed here, recro
     By: All-Pro Reels from District of Columbia, USA   Licence: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
     https://commons.wikimedia.org/wiki/File:Giovani_Bernard_(50677810726)_(1).jpg
     Cropped, recoloured and framed as a card.
+
+
+MATCH PLAYERS
+The body of the players in the match starts from the MakeHuman base mesh (makehumancommunity.org), released as CC0 (public domain).
+
+PLAYER MOVEMENT
+Motion data from mocap.cs.cmu.edu (Carnegie Mellon University Graphics Lab Motion Capture Database).
+The database was created with funding from NSF EIA-0196217.
