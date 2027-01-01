@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.9.1.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.9.2.
 
-## [DOWNLOAD THE MOD (707 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.1/GridironLegends-8.9.1.zip)
+## [DOWNLOAD THE MOD (709 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.2/GridironLegends-8.9.2.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,22 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Download [GridironLegends-8.9.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.1/GridironLegends-8.9.1.zip) (707 MB).
+1. Download [GridironLegends-8.9.2.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.2/GridironLegends-8.9.2.zip) (709 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.9.1 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.9.2 is on**.
 
-Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.9.1. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 8.9.2: speed
+
+- The mod bothers the game about four times less while you walk around the shop, and never in big bursts.
+- A shelf far away is one light model instead of up to twenty-four heavy ones. Walk up and the full models are there before you arrive.
+- Statues, trophies and helmets far away have about a quarter of the points. Up close nothing has changed.
+- Football: the players' bodies cost less, elbows and knees no longer switch back and forth, and there is far less memory to clean up.
+- Can be played together with 8.9 and 8.9.1.
 
 ## New in 8.9.1
 
@@ -42,7 +50,7 @@ Already have an older 8.x version? Just run the new installer and keep your save
 - Tacklers dive at the legs, wrap up and ride the man down. Catches are made with two hands and pulled in to the body
 - New kicks, punts and huddle. A punter waits for the snap, takes his steps, drops the ball and kicks it
 - Replays show all of it in slow motion, and the camera stays on the ball
-- Everybody who plays together needs 8.9.1, because the football rules changed
+- Everybody who plays together needs 8.9 or newer, because the football rules changed
 
 ## New in 8.7.0
 
