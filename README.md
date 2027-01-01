@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.0.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.0.1.
 
-## [DOWNLOAD THE MOD (709 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.0/GridironLegends-9.0.0.zip)
+## [DOWNLOAD THE MOD (709 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.1/GridironLegends-9.0.1.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,22 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.0.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.0/GridironLegends-9.0.0.zip) (709 MB).
+1. Download [GridironLegends-9.0.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.1/GridironLegends-9.0.1.zip) (709 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.0.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.0.1 is on**.
 
 Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 9.0.1: hips
+
+![Before and now](hips.jpg)
+
+- The trousers are closed at the hips: no slit, no torn edge, and the side stripe runs straight from the belt to the knee in every step.
+- A raised thigh meets the belt and the shirt with a clean edge.
+- Can be played together with 8.9 to 9.0.0.
 
 ## New in 9.0.0: solid players, new bodies
 
