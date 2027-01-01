@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.2.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.3.1.
 
-## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.2.0/GridironLegends-9.2.0.zip)
+## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.3.1/GridironLegends-9.3.1.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,26 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.2.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.2.0/GridironLegends-9.2.0.zip) (779 MB).
+1. Download [GridironLegends-9.3.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.3.1/GridironLegends-9.3.1.zip) (779 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.2.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.3.1 is on**.
 
 Already have an older version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 9.3.1: tables, packs, players
+
+![The four builds](builds.jpg)
+
+- Tables: PREPARE starts football. The game starts its own battle twice when you press it, and the mod only stopped the first one, so the old card battle could run instead of football. Every start is stopped now, and the turn by turn battle of the special tables is switched off.
+- If you stand up in the middle of a match, the table finishes the game and is free again.
+- The old battle screen and its cards are hidden from the moment you sit down.
+- Packs no longer flash back to the old design when one is taken or put down, when you pick one up or when you open one. The blue card back is gone too.
+- Cards sit in the middle of their frame from every side.
+- Players have four builds: lean receivers and corners, athletic quarterbacks, powerful backs and linebackers, and heavy linemen with a real belly.
+- Can be played together with 8.9 to 9.2.0, but the PC that hosts the shop should have 9.3.1.
 
 ## New in 9.2.0: movement
 
