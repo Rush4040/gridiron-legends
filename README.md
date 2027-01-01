@@ -34,6 +34,7 @@ Already have an older version? Just run the new installer and keep your save. Ev
 - Bare arms with muscles instead of black sleeves, and a real neck.
 - Every real player has his own skin tone, taken from the photo on his card.
 - Smoother trousers with a straight stripe, a straighter shirt, slimmer socks, rounder helmets.
+- Blockers turn their chest to the man they block and keep their hands on him, instead of reaching across their own body.
 - Can be played together with 8.9 to 9.0.1.
 
 ## New in 9.0.1: hips
