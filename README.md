@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8.9.3.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.0.0.
 
-## [DOWNLOAD THE MOD (709 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.3/GridironLegends-8.9.3.zip)
+## [DOWNLOAD THE MOD (709 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.0/GridironLegends-9.0.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,25 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 8
 
 ## Install
 
-1. Download [GridironLegends-8.9.3.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v8.9.3/GridironLegends-8.9.3.zip) (709 MB).
+1. Download [GridironLegends-9.0.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.0.0/GridironLegends-9.0.0.zip) (709 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 8.9.3 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.0.0 is on**.
 
 Already have an older 8.x version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 9.0.0: solid players, new bodies
+
+![Before and now](solid.jpg)
+
+- Players are solid. Arms, legs, feet, chest and helmet no longer pass through the player himself or the men around him. What is left are brief, shallow touches in the middle of a pile.
+- A tackler lands on top of the runner instead of inside him, and men who end up standing in each other shift apart.
+- New body shapes: chest, a waist, the small of the back, a seat, thighs and calves, a stronger neck, smoother arms.
+- Dark uniforms show their folds instead of being a black shape.
+- Numbers and names lie flat on the shirt with clean edges. Cuffs, hems and trouser seams are closed.
+- All uniforms are painted again. Can be played together with 8.9 to 8.9.3.
 
 ## New in 8.9.3: movement
 
