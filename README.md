@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.1.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.2.0.
 
-## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.1.0/GridironLegends-9.1.0.zip)
+## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.2.0/GridironLegends-9.2.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,14 +17,25 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.1.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.1.0/GridironLegends-9.1.0.zip) (779 MB).
+1. Download [GridironLegends-9.2.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.2.0/GridironLegends-9.2.0.zip) (779 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.1.0 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.2.0 is on**.
 
 Already have an older version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 9.2.0: movement
+
+![A diving tackle](tackle.jpg)
+
+- Players run like people: knees come up, arms pump bent at the elbow, and the feet are on the grass about as briefly as a real sprinter's.
+- The body no longer shakes at speed.
+- Blockers keep chopping their feet and wrestle for position instead of standing still against each other.
+- Tacklers go in low with the shoulder, lock their arms around the runner and ride him down.
+- Diving catches and tackles are no longer stiff, and men standing around between plays each stand their own way.
+- Can be played together with 8.9 to 9.1.0.
 
 ## New in 9.1.0: players
 
