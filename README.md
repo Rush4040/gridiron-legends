@@ -1,14 +1,14 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.3.1.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.4.0.
 
-## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.3.1/GridironLegends-9.3.1.zip)
+## [DOWNLOAD THE MOD (779 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.4.0/GridironLegends-9.4.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
 ![Rookie and Legend cards](cards.png)
 
-- 2,830 football cards, plus graded slabs, Rookie Cards and Legends hidden in packs
+- 2,830 football cards (graded slabs, Rookie Cards and Legends are made, but do not come out of packs yet)
 - Sit down at a battle table, pick your team, press PREPARE, and your cards play an automatic football game, filmed like TV
 - A Playbook Pack with 50 real football plays to collect
 - Football packs, shelf items, posters, statues, floors and wallpaper
@@ -17,14 +17,22 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.3.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.3.1/GridironLegends-9.3.1.zip) (779 MB).
+1. Download [GridironLegends-9.4.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.4.0/GridironLegends-9.4.0.zip) (779 MB).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.3.1 is on**.
+5. When a shop opens, a message on the screen must say **GRIDIRON LEGENDS 9.4.0 is on**.
 
 Already have an older version? Just run the new installer and keep your save. Everybody who plays together needs 8.9 or newer. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
+
+## New in 9.4.0: tables and packs rebuilt
+
+- Tables: PREPARE starts football. The real reason it never did is found: the script engine of this game cannot look up names written in Chinese, and every version before this one asked for the table that way. It never saw you sit down and never saw the battle start. All of that is rebuilt on ways that do work.
+- The pack in your hand, the pack you cut open, the backs of the cards and the play cards had the same fault. They are found in a new way too.
+- The light and sound for a rare card, and the collection poster, read your cards in a new way.
+- Graded cards, rookie cards and legends do NOT come out of packs yet. They had the same fault and need another solution.
+- Everybody in the room needs 9.4.0.
 
 ## New in 9.3.1: tables, packs, players
 
