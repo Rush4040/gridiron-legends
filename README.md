@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.8.1.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.9.0.
 
-## [DOWNLOAD THE MOD (731 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.1/GridironLegends-9.8.1.zip)
+## [DOWNLOAD THE MOD (1,058 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.9.0/GridironLegends-9.9.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,16 +17,29 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.8.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.1/GridironLegends-9.8.1.zip).
+1. Download [GridironLegends-9.9.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.9.0/GridironLegends-9.9.0.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.8.1**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.9.0**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.8.1
+## New in 9.9.0
+
+- A card stand on the street, opposite the shop door. Twelve cards, new ones every day: regular, premium, rookies, legends and PSA. Look at a card, press G to buy. Same cards for everybody in the room, and when one is gone it is gone.
+- Wyatt Palomino works there. Press E to talk to him. Pick "Graded cards", your binder opens, click the card you want graded ($50). He checks it and it comes back in a PSA case: PSA 7, 8, 9, or the rare PSA 10 (about 1 in 8). Your binder shows it in its case. Good cards gain the most.
+- Cards you win at the claw machine, buy at the stand or have graded go into your library by themselves, after a picture of the card on the screen. If that ever fails, the card hangs in the air and a left click takes it.
+- Catch the football: left click within 0.6 seconds before it reaches you. Then throw it back.
+- Knocked down? Now your head lies on the ground and you see it that way.
+- The trampoline throws you five times as high.
+- Fixed: one of the Wyatt Owen cards had a grey lower half.
+- Fixed: a thrown ball could come to rest with its nose in the air.
+
+Everything above has only been tested outside the game so far.
+
+### From earlier versions
 
 - A thrown football knocks people down: customers and friends. The harder the throw, the harder they fall.
 - A card you win at the claw machine is easier to take: aim at it, a message shows, then left click. Two waiting cards hang side by side.
