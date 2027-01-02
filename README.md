@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.12.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.12.1.
 
-## [DOWNLOAD THE MOD (1,186 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.0/GridironLegends-9.12.0.zip)
+## [DOWNLOAD THE MOD (1,186 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.1/GridironLegends-9.12.1.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,21 +17,23 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.12.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.0/GridironLegends-9.12.0.zip).
+1. Download [GridironLegends-9.12.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.1/GridironLegends-9.12.1.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.12.0**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.12.1**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.12.0
+## New in 9.12.1
 
 - Five on five football on the small field outside. Talk to the coach on the sideline (press E), pick a quarterback, a running back, a receiver and two linemen from your own cards, and they come out as real players with the name, number and uniform on the card. Against the computer, or against a friend who talks to the coach too. Coin toss, kickoffs, field goals, punts, four downs, four short quarters. You call each play with the keys 1 to 4. You need no card for a place to play: somebody from the practice squad fills in.
 - The Blitz. One night a week, after seven in the evening, an armored villain with a glowing blade walks the street and hunts players. Team up: he has 600 health, an AK-47 bullet takes 4, a glove punch takes 2. His blade knocks you out for five seconds, and he leaves people alone who are already down. When he falls, everybody who helped gets $2,500.
 - Everything in the street (scooters, the truck, customers running for money) moves more evenly.
 - The goal posts are a little smaller, to fit the field and its players.
+- Long lists in the tablet are worked on in smaller pieces, so the game should stop less when one opens.
+- The football players are as bright as the street around them, taken from the game's own sun.
 
 Everything above has only been tested outside the game so far.
 
