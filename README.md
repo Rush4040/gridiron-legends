@@ -1,37 +1,49 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.5.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.8.0.
 
-## [DOWNLOAD THE MOD (673 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.5.0/GridironLegends-9.5.0.zip)
+## [DOWNLOAD THE MOD (731 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.0/GridironLegends-9.8.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
+![The claw machine](claw.jpg)
+
 ![Playbook cards](plays.jpg)
 
-- 2,830 football cards (graded slabs, Rookie Cards and Legends are made, but do not come out of packs yet)
+- 2,834 football cards, with PSA graded slabs, Rookie Cards and Legends to pull from packs
 - A Playbook Pack with 50 real football plays to collect
 - Football packs, shelf items, posters, statues, floors and wallpaper
 - Posters that show your collection, your best cards and a ring for every finished checklist
 
 ## Install
 
-1. Download [GridironLegends-9.5.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.5.0/GridironLegends-9.5.0.zip).
+1. Download [GridironLegends-9.8.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.0/GridironLegends-9.8.0.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.5.0**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.8.0**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.5.0
+## New in 9.8.0
 
+- A claw machine with 25 PSA graded cards: five worth about $10,000, the others from $2,500. One try costs $1,000. It is in the furniture shop from generation 1, called PSA Graded Card Claw Machine, for $750. It takes the place of the tall cactus, so a tall cactus you already have turns into a claw machine. Stand in front of it and press G. W A S D moves the claw, SPACE drops it, the mouse looks around, G leaves. The dearer the card, the weaker the grip. The fingers bump and push the cards around them, and a card can slip out on the way up. New cards every day in the game. These cards come only out of the machine, not out of packs.
+- The basketball court outside is a small football field now, with goal posts. Kick or throw a ball through them for a field goal.
+- While you hold the ball or wear the gloves, your own figure's arms are hidden on your screen, so you never see four arms.
+- F9: a real football in your hand. Hold the left mouse button to aim, let go to throw.
+- F10: boxing gloves. Customers and friends go down for real and get up again.
+- Graded (PSA 7-10), rookie and legend cards now come out of packs. Any one of them: about 1 in 54 ordinary packs, 1 in 7 premium packs, 1 in 5 of the best packs.
+- Every customer pays by phone at the checkout (the host's game decides this).
+- Every player card has ATTACK and DEFENSE at the bottom, in our own style, worked out from real careers. Card battles use the same numbers.
+- Four new Super Rare cards with 99 attack and 99 defense: two of Wyatt Owen, Mathew Palomino and Tyler Snodsmith.
+- At the card tables you see the live attack and health of every card in the battle.
+- After a card battle, the cards you can pick from face you, so you see what you choose.
 - The football game at the tables is gone. It showed a black field and black players, and the game crashed in that session. Tables play the game's own card battle again.
 - Cards from a pack turn over properly now. On some cards our football back stayed in front of the picture.
 - The big grey message bar is a slim strip now. Your collection is a small football field: the ball moves to the end zone as you collect.
 - The Season Leaders poster is now My Best Cards: the nine finest players you own. The ring case gives you a ring for every checklist you finish.
 - The gold light and falling paper over a rare card are gone, because they used the same paint that went black. The words and the sounds are still there.
-- Graded cards, rookie cards and legends still do not come out of packs.
 
 To remove it, delete `CardShopSim\Mods\GridironLegends` in the game folder.
 
