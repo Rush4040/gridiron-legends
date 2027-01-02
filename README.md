@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.9.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.10.0.
 
-## [DOWNLOAD THE MOD (1,058 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.9.0/GridironLegends-9.9.0.zip)
+## [DOWNLOAD THE MOD (1,068 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.10.0/GridironLegends-9.10.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,16 +17,26 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.9.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.9.0/GridironLegends-9.9.0.zip).
+1. Download [GridironLegends-9.10.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.10.0/GridironLegends-9.10.0.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.9.0**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.10.0**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.9.0
+## New in 9.10.0
+
+- F8: an AK-47. Hold the left mouse button to fire, the right one to aim. 30 rounds, then it reloads by itself. People who are hit go down, with blood: other players for 3 seconds, customers for 10.
+- F10 gloves: hold the right mouse button to block. Two punches in a row are blocked, the third gets through. After three quiet seconds the count starts again.
+- F12: a money gun that shoots $20 bills out of the shop's purse. Customers run for them, bend down and pick them up, and go back to what they were doing when the money is gone. A player who walks over a bill gets the $20. F12 is also Steam's screenshot key, so Steam may take a picture too.
+- An electric scooter in front of each of the four player shops. E gets on and off, W and S for speed, A and D to steer, left click rings the bell. 15 seconds after you get off it is back at its shop.
+- All four shops that players can own are open from the start. The building-site boards are gone.
+
+Everything above has only been tested outside the game so far.
+
+### From earlier versions
 
 - A card stand on the street, opposite the shop door. Twelve cards, new ones every day: regular, premium, rookies, legends and PSA. Look at a card, press G to buy. Same cards for everybody in the room, and when one is gone it is gone.
 - Wyatt Palomino works there. Press E to talk to him. Pick "Graded cards", your binder opens, click the card you want graded ($50). He checks it and it comes back in a PSA case: PSA 7, 8, 9, or the rare PSA 10 (about 1 in 8). Your binder shows it in its case. Good cards gain the most.
@@ -36,11 +46,6 @@ Already have an older version? Close the game, run the new installer and keep yo
 - The trampoline throws you five times as high.
 - Fixed: one of the Wyatt Owen cards had a grey lower half.
 - Fixed: a thrown ball could come to rest with its nose in the air.
-
-Everything above has only been tested outside the game so far.
-
-### From earlier versions
-
 - A thrown football knocks people down: customers and friends. The harder the throw, the harder they fall.
 - A card you win at the claw machine is easier to take: aim at it, a message shows, then left click. Two waiting cards hang side by side.
 - The claw machine's "You need $1,000" text no longer stays on the screen.
