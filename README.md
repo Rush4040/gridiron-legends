@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.11.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.12.0.
 
-## [DOWNLOAD THE MOD (1,073 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.11.0/GridironLegends-9.11.0.zip)
+## [DOWNLOAD THE MOD (1,186 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.0/GridironLegends-9.12.0.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,24 +17,31 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.11.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.11.0/GridironLegends-9.11.0.zip).
+1. Download [GridironLegends-9.12.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.12.0/GridironLegends-9.12.0.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.11.0**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.12.0**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.11.0
+## New in 9.12.0
+
+- Five on five football on the small field outside. Talk to the coach on the sideline (press E), pick a quarterback, a running back, a receiver and two linemen from your own cards, and they come out as real players with the name, number and uniform on the card. Against the computer, or against a friend who talks to the coach too. Coin toss, kickoffs, field goals, punts, four downs, four short quarters. You call each play with the keys 1 to 4. You need no card for a place to play: somebody from the practice squad fills in.
+- The Blitz. One night a week, after seven in the evening, an armored villain with a glowing blade walks the street and hunts players. Team up: he has 600 health, an AK-47 bullet takes 4, a glove punch takes 2. His blade knocks you out for five seconds, and he leaves people alone who are already down. When he falls, everybody who helped gets $2,500.
+- Everything in the street (scooters, the truck, customers running for money) moves more evenly.
+- The goal posts are a little smaller, to fit the field and its players.
+
+Everything above has only been tested outside the game so far.
+
+### From 9.11.0
 
 - eBay store in the tablet. List a card from your binder at your own price. Lower prices sell faster, offers come in, and eBay keeps its fee, like the real one. You can take a listing back.
 - Glass Trophy Case for PSA 10 cards, in the furniture shop. It fills itself with the twelve best PSA 10s from your binder, and more of them bring in more customers. It takes the place of the red potted plant, so a red potted plant you already have turns into a trophy case.
 - The golden customer. Every few days a man in a gold suit walks up to a player's shop with a briefcase. Press E to talk: he pays far more than your best PSA 10 is worth, or he sells you one for half price. He waits under three minutes.
 - Armored truck day. Every few days a truck comes into town, takes the corner too fast and turns over, and 32 packs spill onto the street. Walk over a pack to grab it. You have 45 seconds, then your packs lie outside your shop's door. If the game refuses them, you get the money instead.
 - The AK-47 (F8) is rebuilt: a climbing spray pattern, tracers, muzzle fire, smoke, flying shells, bullet holes and sparks, a full reload with a new magazine, and new sounds. R reloads.
-
-Everything above has only been tested outside the game so far.
 
 ### From earlier versions
 
