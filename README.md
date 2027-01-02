@@ -1,8 +1,8 @@
 # Gridiron Legends
 
-A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.8.0.
+A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9.8.1.
 
-## [DOWNLOAD THE MOD (731 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.0/GridironLegends-9.8.0.zip)
+## [DOWNLOAD THE MOD (731 MB)](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.1/GridironLegends-9.8.1.zip)
 
 **Do not use the green Code button.** That only downloads this page, not the mod or its installer.
 
@@ -17,17 +17,25 @@ A free football card makeover for **Card Shop Simulator Multiplayer**. Version 9
 
 ## Install
 
-1. Download [GridironLegends-9.8.0.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.0/GridironLegends-9.8.0.zip).
+1. Download [GridironLegends-9.8.1.zip](https://github.com/Rush4040/gridiron-legends/releases/download/v9.8.1/GridironLegends-9.8.1.zip).
 2. Right click the zip and choose **Extract All**.
 3. Open the new folder and double click **INSTALL - double click me**. It finds the game and copies the mod.
    Windows may show a blue warning because the file comes from the internet: *More info > Run anyway*.
 4. Start the game and turn on Gridiron Legends in the mod menu. Never played with it before? Start a new save.
-5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.8.0**.
+5. When a shop opens, a slim strip at the top must say **GRIDIRON LEGENDS 9.8.1**.
 
 Already have an older version? Close the game, run the new installer and keep your save. Everybody who plays together should have the same version. If something goes wrong, double click **SEND LOG - if something is wrong** and send the file it puts on your Desktop.
 
-## New in 9.8.0
+## New in 9.8.1
 
+- A thrown football knocks people down: customers and friends. The harder the throw, the harder they fall.
+- A card you win at the claw machine is easier to take: aim at it, a message shows, then left click. Two waiting cards hang side by side.
+- The claw machine's "You need $1,000" text no longer stays on the screen.
+- A thrown football disappears 5 seconds after it lands.
+- Goods stay in the box when you throw a delivery box down. Before, they hung in the air.
+- The tablet should open without the long freezes in a full shop.
+- The name over the shop door uses one font, so its letters should no longer turn into rings and crosses.
+- Fixed: a card that slipped out of the claw stayed in the air.
 - A claw machine with 25 PSA graded cards: five worth about $10,000, the others from $2,500. One try costs $1,000. It is in the furniture shop from generation 1, called PSA Graded Card Claw Machine, for $750. It takes the place of the tall cactus, so a tall cactus you already have turns into a claw machine. Stand in front of it and press G. W A S D moves the claw, SPACE drops it, the mouse looks around, G leaves. The dearer the card, the weaker the grip. The fingers bump and push the cards around them, and a card can slip out on the way up. New cards every day in the game. These cards come only out of the machine, not out of packs.
 - The basketball court outside is a small football field now, with goal posts. Kick or throw a ball through them for a field goal.
 - While you hold the ball or wear the gloves, your own figure's arms are hidden on your screen, so you never see four arms.
